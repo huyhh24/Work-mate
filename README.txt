@@ -1,17 +1,9 @@
-WORKMATE – BẢN ĐẦU TIÊN
+WorkMate – bản cập nhật chu kỳ lương 26–25
 
-Đây là bản web app cài được lên màn hình chính Android (PWA), có thể dùng offline sau lần mở đầu tiên qua HTTPS.
+Cài đặt/cập nhật trên GitHub Pages:
+1. Giải nén ZIP này trên điện thoại.
+2. Mở repo GitHub Work-mate, tải lên và ghi đè 6 tệp: index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png, apple-touch-icon.png.
+3. Commit changes.
+4. Mở WorkMate bằng Chrome, tải lại trang hoặc đóng/mở lại ứng dụng để nhận bản mới.
 
-CÁCH DÙNG THỬ:
-1. Đưa toàn bộ thư mục lên một dịch vụ hosting tĩnh có HTTPS (ví dụ GitHub Pages hoặc Netlify).
-2. Mở đường dẫn trang web bằng Chrome trên Android.
-3. Chọn menu Chrome > Cài đặt ứng dụng / Thêm vào màn hình chính.
-4. Mở WorkMate từ biểu tượng trên màn hình chính.
-
-LƯU Ý:
-- Dữ liệu được lưu trong bộ nhớ trình duyệt trên thiết bị (localStorage), không tự đồng bộ lên đám mây.
-- Nên vào Cài đặt > Xuất bản sao lưu định kỳ.
-- Lương công = 16.000.000 / 26; mỗi ca đủ 8 tiếng = 1 công.
-- Ca 3 cộng phụ cấp 150.000đ/ca.
-- Ngày lễ: hệ số cấu hình là hệ số tổng tiền công của ngày đó, thay thế tiền công thường; phụ cấp ca 3 vẫn cộng riêng nếu làm ca 3.
-- Đây là bản MVP để thử nghiệm. Chưa phải APK Android native.
+Chu kỳ lương được đặt theo tháng kết thúc: ngày 26 tháng trước đến hết ngày 25 tháng đang xem. Khi mở ứng dụng, kỳ hiện tại được tự chọn theo ngày hôm nay (ngày 26 trở đi sẽ chuyển sang kỳ kết thúc ở tháng kế tiếp). Lịch và lịch sử hiển thị đúng 31 ngày của chu kỳ. Dữ liệu cũ trong localStorage không bị xóa bởi bản cập nhật này. Hãy giữ nguyên dữ liệu trang web và không chọn Xóa dữ liệu trang web khi cập nhật.
